@@ -12,6 +12,6 @@
 `$ yarn build`
 
 ## Run it
-`$ ps -ef | grep ''`
+`$ ps -ef | grep 'http-server'`
 
 `$ yarn serve`
